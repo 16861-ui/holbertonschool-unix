@@ -2,3 +2,4 @@ Shell Basics
 
 * **0-bring_me_home**: Changes the working directory to the user's home directory.
 * **1-listfiles**: Displays the current directory contents in a long format.
+* **2-listmorefiles**: Displays the current directory contents, including hidden files, in long format.
